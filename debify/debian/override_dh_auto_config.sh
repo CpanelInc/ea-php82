@@ -18,7 +18,7 @@ cp ext/bcmath/libbcmath/LICENSE libbcmath_LICENSE
 
 pushd sapi
 tar -xvf $SOURCE1 --exclude=Makefile.frag --exclude=config.m4
-cp litespeed-$(litespeed_version)/* litespeed
+cp litespeed-${litespeed_version}/* litespeed
 popd
 
 # ----- Manage known as failed test -------

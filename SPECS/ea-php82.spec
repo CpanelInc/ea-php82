@@ -111,7 +111,7 @@ Vendor:   cPanel, Inc.
 Name:     %{?scl_prefix}php
 Version:  8.2.36
 # Doing release_prefix this way for Release allows for OBS-proof versioning, See EA-4588 for more details
-%define release_prefix 3
+%define release_prefix 4
 Release:  %{release_prefix}%{?dist}.cpanel
 # All files licensed under PHP version 3.01, except
 # Zend is licensed under Zend
@@ -1668,6 +1668,9 @@ fi
 %files zip -f files.zip
 
 %changelog
+* Tue Nov 24 2026 Dan Muey <daniel.muey@webpros.com> - 8.2.36-4
+- EA4-421: Use [EA4-421] marker in FPM PHP_ADMIN_VALUE refusal log/comments
+
 * Mon Nov 23 2026 Dan Muey <daniel.muey@webpros.com> - 8.2.36-3
 - EA4-421: Ignore request-supplied PHP_ADMIN_VALUE (FPM)
 

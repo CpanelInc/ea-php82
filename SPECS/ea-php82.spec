@@ -111,7 +111,7 @@ Vendor:   cPanel, Inc.
 Name:     %{?scl_prefix}php
 Version:  8.2.36
 # Doing release_prefix this way for Release allows for OBS-proof versioning, See EA-4588 for more details
-%define release_prefix 4
+%define release_prefix 5
 Release:  %{release_prefix}%{?dist}.cpanel
 # All files licensed under PHP version 3.01, except
 # Zend is licensed under Zend
@@ -120,7 +120,7 @@ License:  PHP and Zend and BSD
 Group:    Development/Languages
 URL:      http://www.php.net/
 
-%global litespeed_version 8.4
+%global litespeed_version 8.5
 
 Source0: php-%{version}.tar.bz2
 Source1: https://www.litespeedtech.com/packages/lsapi/php-litespeed-%{litespeed_version}.tgz
@@ -1668,6 +1668,9 @@ fi
 %files zip -f files.zip
 
 %changelog
+* Mon Nov 30 2026 Cory McIntire <cory.mcintire@webpros.com> - 8.2.36-5
+- EA-13677: Update php-litespeed to 8.5
+
 * Tue Nov 24 2026 Dan Muey <daniel.muey@webpros.com> - 8.2.36-4
 - EA4-421: Use [EA4-421] marker in FPM PHP_ADMIN_VALUE refusal log/comments
 
